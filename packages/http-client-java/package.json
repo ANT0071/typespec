@@ -66,8 +66,8 @@
   "dependencies": {
     "@autorest/codemodel": "~4.20.1",
     "@typespec/http-client-java": "file:",
-    "js-yaml": "~4.1.0",
-    "lodash": "~4.17.21"
+    "js-yaml": "~4.1.1",
+    "lodash": "~4.17.23"
   },
   "devDependencies": {
     "@azure-tools/typespec-autorest": "0.60.0",
