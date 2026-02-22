@@ -43,7 +43,7 @@
     "@typespec/spec-api": "workspace:^",
     "@typespec/spec-coverage-sdk": "workspace:^",
     "@typespec/versioning": "workspace:^",
-    "ajv": "~8.17.1",
+    "ajv": "~8.18.0",
     "body-parser": "^2.2.0",
     "deep-equal": "^2.2.0",
     "express": "^5.1.0",

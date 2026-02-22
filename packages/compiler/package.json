@@ -107,7 +107,7 @@
   "dependencies": {
     "@babel/code-frame": "~7.27.1",
     "@inquirer/prompts": "^7.4.0",
-    "ajv": "~8.17.1",
+    "ajv": "~8.18.0",
     "change-case": "~5.4.4",
     "env-paths": "^3.0.0",
     "globby": "~14.1.0",
