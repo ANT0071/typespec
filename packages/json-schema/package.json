@@ -73,6 +73,6 @@
   },
   "dependencies": {
     "@typespec/asset-emitter": "workspace:^",
-    "yaml": "~2.8.0"
+    "yaml": "~2.8.3"
   }
 }
